@@ -1,3 +1,8 @@
+## landing page v2
+
+![image](https://github.com/podcastjs/podcastjs/assets/3322836/2acac298-73b0-43b5-ac02-c5d87b98694c)
+
+
 ## landing page v1
 
 ![image](https://github.com/podcastjs/podcastjs/assets/3322836/7b9f6d81-df7c-46c1-8442-e5b5ee895740)
